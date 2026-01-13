@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VisionID - Face Recognition AI",
+  "description": "A sophisticated facial analysis and recognition platform powered by Gemini 3. Identify features, emotions, and attributes in real-time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
